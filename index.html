@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uma Surpresa Especial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="intro-section" id="intro">
+            <h1 class="main-title">Uma Jornada Chegou ao Fim...</h1>
+            <p class="subtitle">E uma nova está prestes a começar</p>
+            <button class="reveal-btn" onclick="startReveal()">Clique para descobrir</button>
+        </div>
+
+        <div class="reveal-section hidden" id="reveal">
+            <div class="graduation-cap">🎓</div>
+            <h2 class="announcement">Eu me formei!</h2>
+            <p class="message">Depois de anos de dedicação, chegou o momento mais especial da minha vida acadêmica.</p>
+            
+            <div class="emotional-quote">
+                <p>"Sozinho eu jamais teria chegado até aqui..."</p>
+                <p>"Cada lágrima, cada sacrifício, cada palavra de apoio de vocês me trouxe até este momento."</p>
+            </div>
+            
+            <div class="invitation-container">
+                <h3>E vocês são meus convidados especiais!</h3>
+                <div class="family-invites">
+                    <div class="invite-card" data-person="mamae">
+                        <div class="card-front">
+                            <div class="heart-icon">💝</div>
+                            <h4>Para a Mamãe</h4>
+                            <p>"Você me ensinou que sonhos se conquistam com amor e perseverança,Cada abraço nos momentos difíceis e sempre me ajudando em tudo,eu te amo muito mãe... Este diploma também é seu, mãe."</p>
+                            <div class="memory">💕 Minha eterna inspiração</div>
+                        </div>
+                    </div>
+                    <div class="invite-card" data-person="papai">
+                        <div class="card-front">
+                            <div class="heart-icon">👨‍👧</div>
+                            <h4>Para o Papai</h4>
+                            <p>"o dinheiro investido,o tempo seu trabalhando e chegando cansado em casa. Você nunca mediu esforços para que eu pudesse estudar. Hoje colho os frutos do seu amor incondicional."</p>
+                            <div class="memory">💪 O Melhor pai de todos</div>
+                        </div>
+                    </div>
+                    <div class="invite-card" data-person="irma">
+                        <div class="card-front">
+                            <div class="heart-icon">👭</div>
+                            <h4>Para minha Irmã</h4>
+                            <p>"Minha companheira de vida, que dividiu comigo cada alegria e cada lágrima. Você sempre me ajudou e me levou em todos os lugares que te pedi. Obrigada por ser minha melhor amiga e minha irmã"</p>
+                            <div class="memory">✨ Minha alma gêmea</div>
+                        </div>
+                    </div>
+                    <div class="invite-card" data-person="cunhado">
+                        <div class="card-front">
+                            <div class="heart-icon">🤝</div>
+                            <h4>Para meu Cunhado</h4>
+                            <p>"Você chegou e se tornou família de verdade. Obrigada por cuidar da minha irmã. Sua presença tornou nossa família ainda mais especial."</p>
+                            <div class="memory">🏠 Cunhado</div>
+                        </div>
+                    </div>
+                    <div class="invite-card" data-person="vovo">
+                        <div class="card-front">
+                            <div class="heart-icon">👴</div>
+                            <h4>Para vô</h4>
+                            <p>""Meu querido vô, você me ensinou que a vida é feita de pequenos momentos especiais. Suas histórias, seus abraços, sua presença sempre me deram força.Você sempre estará comigo no peito,seu neto se formou!"
+</p>
+                            <div class="memory">🌟</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="final-message">
+                <div class="emotional-text">
+                    <p>"Esta conquista não é só minha... é NOSSA!"</p>
+                    <p>Cada página que estudei, vocês estavam lá. Cada prova que fiz, vocês torceram. Cada momento de desânimo, vocês me levantaram.</p>
+                    <p>Quando eu subir no palco para receber meu diploma, vou levar vocês comigo no meu coração. Porque sem vocês, nada disso seria possível.</p>
+                </div>
+                <div class="countdown-container">
+                    <p class="date-info">🎓 09\12\2025 🎓</p>
+                    <p class="save-date">Guardem esta data no coração! e tem uma surpresa abaixo</p>
+                    <div class="love-message">Amo vocês mais que tudo! 💖</div>
+                </div>
+            </div>
+            
+            <div class="surprise-reveal">
+                <p class="surprise-text">🎁 E tem mais uma surpresa... 🎁</p>
+                <button class="surprise-btn" onclick="showSurprise()">Clique aqui!</button>
+                <div class="hidden" id="final-surprise">
+                    <p class="final-surprise-text">Já comprei os convites do baile para todos vocês! 🎫✨</p>
+                    <p>Vocês não vão perder o momento mais importante da minha vida!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="floating-hearts"></div>
+    <script src="script.js"></script>
+</body>
+</html>
